@@ -23,16 +23,16 @@ Complete any one of the following:
 
 ## 🎓 Educational Applications
 
-**Example 1: Study Guide**  
+**Example 1:**  
 "📚 Create a comprehensive study guide for Class 10 Science covering Physics, Chemistry, and Biology. Include key concepts, formulas, diagrams, and practice questions."
 
-**Example 2: Research Plan**  
+**Example 2:**  
 "📝 Design a research plan to study the impact of social media on teenagers’ mental health. Include objectives, methodology, data collection techniques, and expected outcomes."
 
 **Example 3: Learning Curriculum**  
 "💻 Develop a 4-week online learning curriculum to teach beginners Python programming. Include lessons, exercises, projects, and assessment criteria."
 
-**Example 4: Educational Memes**  
+**Example 4:**  
 "😂 Generate 5 funny memes for a school event that encourage students to learn languages. Memes should be related to studies and school subjects."
 
 **Example 5:**  
